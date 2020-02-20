@@ -23,9 +23,4 @@ mediante gráficas y la ruta recorrida mediante Google Maps.
 
 ## Visión global de la App
 
-
-
-
-
-
 ![](https://github.com/otero9/tracksports/issues/1#issue-568208075)
