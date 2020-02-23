@@ -10,6 +10,10 @@ Es un dispositivo que se coloca el jugador y a través de él se realizan medici
 
 Es un dispositivo GPS de la marca Garmin. Esta marca tiene un SDK accesible.
 
-- Polar Team pro
+- https://www.polar.com/es/productos_b2b/team-pro
 
 Dispositivo pero pensado para equipos y es necesario comprar 10. Cuesta como 5.000 euros..
+
+- https://www.polar.com/es/productos/accesorios/sensor_de_frecuencia_card_aca_h10
+
+Sensor de frecuencia cardíaca.
