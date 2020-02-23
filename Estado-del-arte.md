@@ -11,4 +11,5 @@ Es un dispositivo que se coloca el jugador y a través de él se realizan medici
 Es un dispositivo GPS de la marca Garmin. Esta marca tiene un SDK accesible.
 
 - Polar Team pro
+
 Dispositivo pero pensado para equipos y es necesario comprar 10. Cuesta como 5.000 euros..
