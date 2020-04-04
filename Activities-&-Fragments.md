@@ -1,13 +1,13 @@
-* MainActivity.java: Actividad principal
+* MainActivity.java: Actividad principal que ejecuta la app.
 
-* HomeFragment.java: Fragment de la home de la App
+* HomeFragment.java: Fragment de la home de la App.
   * UpdatableRunningFragment.java: Fragment utilizado para actualizar los datos de movimiento-tiempo.
 
-* ExerciseDetailActivity.java: Actividad para los detalles de ejercicio
-  * ExerciseGraphFragment.java: Fragment para el gráfico del ejercicio
+* ExerciseDetailActivity.java: Actividad para los detalles de ejercicio.
+  * ExerciseGraphFragment.java: Fragment para el gráfico del ejercicio.
   * ExerciseRouteFragment.java: Fragment para la ruta del ejercicio.
   * ExerciseSummaryFragment.java: Fragment para el resumen del ejercicio.
-  * DiaryFragment.java: 
+  * DiaryFragment.java: fragment para los ejercicios pendientes.
 
 * MapFragment.java: Fragment utilizado para mostrar el mapa.
 
