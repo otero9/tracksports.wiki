@@ -1,7 +1,7 @@
 A continuación se listan los puntos donde se ha visto necesario utilizar tareas asíncronas en nuestra app:
 
 * En la Home o pantalla principal de nuestra aplicación donde se visualiza el estado actual del ejercicio, cuando este se finaliza, su registro se realizará con una tarea asíncrona. (HomeFragment.java -> AsyncSaveExercise)
-Ejemplo:
+Ejemplo (si el usuario hace click en "Accept"):
 ![](https://github.com/otero9/tracksports/blob/master/exercise_home.png)
 
 * Si el usuario se quiere sincronizar con el servicio web, la autenticación del mismo se realizará asíncronamente. (AutenticationWSAsync.java)
