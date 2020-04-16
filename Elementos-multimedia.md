@@ -5,4 +5,5 @@ En la creación del perfil se ofrece la opción de poner una foto para favorecer
 * Saltar al siguiente paso sin escoger ninguna de las dos opciones anteriores. En este caso, se fijará un avatar clásico por defecto para todos los usuarios que escojan esta opción.
 
 ![](https://github.com/otero9/tracksports/blob/master/image_1.png)
+
 ![](https://github.com/otero9/tracksports/blob/master/image2_.png)
