@@ -4,7 +4,7 @@ A continuación se listan los puntos donde se ha visto necesario utilizar tareas
 
 * Si el usuario se quiere sincronizar con el servicio web, la autenticación del mismo se realizará asíncronamente. (AutenticationWSAsync.java)
 
-* En el registro de un nuevo perfil para poder estar sincronizado.(RegisterProfileWSAsync.java)
+* En el registro de un nuevo perfil para poder estar sincronizado. (RegisterProfileWSAsync.java)
 
 * En el caso de que el usuario esté sincronizado contra el servicio web, la operación de modificar los datos del perfil también se hace de manera asíncrona. (EditProfileWSAsync.java)
 
