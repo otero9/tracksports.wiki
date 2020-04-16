@@ -6,4 +6,4 @@ En la creación del perfil se ofrece la opción de poner una foto para favorecer
 
 ![](https://github.com/otero9/tracksports/blob/master/image_1.png)
 
-![](https://github.com/otero9/tracksports/blob/master/image2_.png)
+![](https://github.com/otero9/tracksports/blob/master/image_2.png)
