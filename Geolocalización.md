@@ -9,6 +9,6 @@ La implementación del rastreo de la localización se realiza en las siguientes 
 
 Por otro lado también se hace uso de la localización en las siguientes clases:
 
-* GoogleMapPositionFragment: Clase encargada de calcular y representar la posición actual del usuario.
+* GoogleMapPositionFragment: Clase encargada de calcular y representar la posición actual del dispositivo.
 * GoogleMapRouteFragment: Clase encargada de calcular y representar la ruta finalizada.
 * GoogleMapTrackerFragment: Clase encargada de calcular y representar la ruta actual.
