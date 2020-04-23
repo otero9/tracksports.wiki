@@ -1,6 +1,6 @@
 Welcome to the tracksports wiki!
 
-[Explicación del proyecto](https://github.com/otero9/tracksports/wiki/Tracksports:-App-para-el-control-y-registro-de-la-actividad-f%C3%ADsica)
+[Explicación del proyecto/app](https://github.com/otero9/tracksports/wiki/Tracksports:-App-para-el-control-y-registro-de-la-actividad-f%C3%ADsica)
 
 [Estado del arte](https://github.com/otero9/tracksports/wiki/Estado-del-arte)
 
