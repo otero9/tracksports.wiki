@@ -21,3 +21,5 @@ Welcome to the tracksports wiki!
 [Elementos multimedia](https://github.com/otero9/tracksports/wiki/Elementos-multimedia)
 
 [Geolocalización](https://github.com/otero9/tracksports/wiki/Geolocalizaci%C3%B3n)
+
+[Almacenamiento y Modelo de Datos](https://github.com/otero9/tracksports/wiki/Almacenamiento-y-Modelo-de-Datos)
