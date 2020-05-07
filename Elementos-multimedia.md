@@ -4,6 +4,6 @@ En la creación del perfil se ofrece la opción de poner una foto para favorecer
 * Escoger una foto de los registros/galería del dispositivo del usuario para ponerla como foto su foto de perfil.
 * Saltar al siguiente paso sin escoger ninguna de las dos opciones anteriores. En este caso, se fijará un avatar clásico por defecto para todos los usuarios que escojan esta opción.
 
-![](https://github.com/otero9/tracksports/blob/master/image_1.png)
+![](https://github.com/otero9/tracksports/blob/master/images/home/image_1.png)
 
-![](https://github.com/otero9/tracksports/blob/master/image_2.png)
+![](https://github.com/otero9/tracksports/blob/master/images/home/image_2.png)
