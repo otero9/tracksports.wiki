@@ -1,4 +1,4 @@
-Welcome to the tracksports wiki!
+Welcome to the TrackSports wiki!
 
 # Table of Contents
 
