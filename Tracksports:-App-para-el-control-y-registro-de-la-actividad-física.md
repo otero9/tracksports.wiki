@@ -1,8 +1,6 @@
 
 ## Objetivo
-El objetivo es elaborar una aplicación para la monitorización de la actividad física
-orientada principalmente a las personas mayores pero válida para cualquier tipo de
-público. Para ello se desarrollarán los siguientes puntos:
+El objetivo es elaborar una aplicación para la monitorización de la actividad física. Para ello se desarrollarán los siguientes puntos:
 * Desarrollar una aplicación móvil sobre la plataforma de Android que se encargue de
 obtener datos de posicionamiento a partir del GPS y el movimiento del usuario a partir del
 acelerómetro.
