@@ -1,6 +1,6 @@
 Las funcionalidades que requieren almacenamiento son:
 * El perfil del usuario.
-* Los ejercicios del usuario.
+* Los ejercicios del usuario. Tanto los ya realizados como los pendientes o planificados.
 * Las posiciones en el mapa del usuario en cada ejercicio.
 
 En este proyecto se ha utilizado el gestor de BBDD SQLite junto al patrón DAO para llevar a cabo la definición de la persistencia de datos. Se ha decidido utilizar esta tecnología porque Android proporciona una API muy completa y sencilla para su tratamiento. Esto junto al uso del patrón DAO, dan la posibilidad de independizar el acceso a los datos del resto de la aplicación permitiendo cambiar la implementación, o el propio gestor de BBDD, sólo modificando la capa Modelo quedando oculto el cambio al resto de capas.
