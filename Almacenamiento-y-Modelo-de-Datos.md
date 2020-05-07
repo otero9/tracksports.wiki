@@ -2,7 +2,7 @@
 En este proyecto se ha utilizado el gestor de BBDD SQLite junto al patrón DAO para llevar a cabo la definición de la persistencia de datos. Se ha decidido utilizar esta tecnología porque Android proporciona una API muy completa y sencilla para su tratamiento. Esto junto al uso del patrón DAO, dan la posibilidad de independizar el acceso a los datos del resto de la aplicación permitiendo cambiar la implementación, o el propio gestor de BBDD, sólo modificando la capa Modelo quedando oculto el cambio al resto de capas.
 
 En el siguiente diagrama se muestran las clases persistentes que componen el modelo de la aplicación:
-![](https://github.com/otero9/tracksports/blob/master/clasesPersistentes.png)
+![](https://github.com/otero9/tracksports/blob/master/images/Almacenamiento/clasesPersistentes.png)
 
 El uso del patrón DAO se hace en conjunción con el patrón DTO, para definir los objetos de la persistencia de datos.
 
@@ -15,7 +15,7 @@ En el desarrollo de la aplicación, se ha decidido crear una clase DAO junto a s
 * ExerciseMapPositionDAO y ExerciseMapPositionDAOImpl: Interfaz de acceso a la tabla donde se almacenan las relaciones entre ejercicios y coordenadas.
 
 A continuación se muestra el detalle del DAO de acceso a las actividades:
-![](https://github.com/otero9/tracksports/blob/master/exerciseDAO.png)
+![](https://github.com/otero9/tracksports/blob/master/images/Almacenamiento/exerciseDAO.png)
 
 A la hora de representar los objetos del domino de persistencia y de transferencia de datos a otras aplicaciones, se ha decidido utilizar al patrón DTO para encapsular sus atributos y facilitar el manejo de dicha información.
 
@@ -35,6 +35,6 @@ MapPosition: Encapsula la información de las coordenadas obtenidas en la aplica
 * AuthenticationResponseWS: Respuesta de la autenticación de un perfil a través del WebService.
 
 A continuación se muestra el detalle del DTO del perfil:
-![](https://github.com/otero9/tracksports/blob/master/perfilDTO.png)
+![](https://github.com/otero9/tracksports/blob/master/images/Almacenamiento/perfilDTO.png)
 
 
