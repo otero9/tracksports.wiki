@@ -2,7 +2,7 @@
 
 ## Index
 
-1. [Explicación del proyecto/app](https://github.com/otero9/tracksports/wiki/Tracksports:-App-para-el-control-y-registro-de-la-actividad-f%C3%ADsica)
+1. [Tracksports: App para el control y registro de la actividad física](https://github.com/otero9/tracksports/wiki/Tracksports:-App-para-el-control-y-registro-de-la-actividad-f%C3%ADsica)
 
 2. [Estado del arte](https://github.com/otero9/tracksports/wiki/Estado-del-arte)
 
