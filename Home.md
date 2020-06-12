@@ -27,3 +27,9 @@
 12. [Almacenamiento y Modelo de Datos](https://github.com/otero9/tracksports/wiki/Almacenamiento-y-Modelo-de-Datos)
 
 13. [Funcionalidades de sensorización](https://github.com/otero9/tracksports/wiki/Funcionalidades-de-sensorizaci%C3%B3n)
+
+14. [Google Fit](https://www.google.com/fit/)
+
+14. [APKs disponibles](https://github.com/otero9/tracksports/tree/master/apks)
+
+15. [Versión Google Play](https://play.google.com/apps/test/com.udc.master.tfm.tracksports/2)
