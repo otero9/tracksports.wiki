@@ -24,4 +24,4 @@ mediante gráficas y la ruta recorrida mediante Google Maps.
 Esta app se integrará con servicios como **Acelerómetro**, **GPS**, **Google Fit**,
 **Google Maps** o **Android Plot**.
 
-![](https://github.com/otero9/tracksports/blob/master/images/home/comunicaciones.PNG)
+![](https://github.com/otero9/tracksports/blob/master/images/home/comunicaciones.png)
