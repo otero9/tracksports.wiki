@@ -33,3 +33,7 @@
 14. [APKs disponibles](https://github.com/otero9/tracksports/tree/master/apks)
 
 15. [Versión Google Play](https://play.google.com/apps/test/com.udc.master.tfm.tracksports/2)
+
+16. [Presentación](https://docs.google.com/presentation/d/1LgO8CUHe-WqfGkxDZWTbSZmugx7mq9VFNO3roMFbSRE/edit?usp=sharing)
+
+17. [Demo]
